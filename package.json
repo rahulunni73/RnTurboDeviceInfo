@@ -117,7 +117,7 @@
   "codegenConfig": {
     "name": "RnTurboDeviceInfoSpec",
     "type": "modules",
-    "jsSrcsDir": "src",
+    "jsSrcsDir": "specs",
     "android": {
       "javaPackageName": "com.rnturbodeviceinfo"
     }

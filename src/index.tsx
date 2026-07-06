@@ -1,1 +1,18 @@
-export { multiply } from './multiply';
+export {
+  getAvailableMemory,
+  getBatteryPercentage,
+  getDevice,
+  getDeviceBrand,
+  getDeviceManufacturer,
+  getDeviceModel,
+  getHardware,
+  getIsACBatteryCharge,
+  getIsBatteryCharging,
+  getIsLowMemory,
+  getIsUSBBatteryCharge,
+  getOsName,
+  getOsVersion,
+  getProduct,
+  getReadableVersion,
+  getTotalMemory,
+} from './device.native';
