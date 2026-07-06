@@ -26,8 +26,7 @@ import {
   getTotalMemory,
 } from 'rn-turbo-device-info';
 
-import {SafeAreaView} from 'react-native-safe-area-context'
-
+import {SafeAreaView} from 'react-native-safe-area-context';
 const COLORS = {
   bg: '#F3F5F8',
   surface: '#FFFFFF',
